@@ -1,0 +1,22 @@
+{
+  "selected_pdf_sha256": "f689444a55c3fc95d5809a4dad0b51aed5adc84d9b1867a331597bdc569f767b",
+  "source_images": [
+    {
+      "asset": "01-strategy.png",
+      "sha256": "dac3fa427716090fb712b50d3cdbb6db6b0a41c2a027661764c12f872c4d9749"
+    },
+    {
+      "asset": "02-reported-performance.png",
+      "sha256": "ef9137a04d8f05463ed53bea8b14f15e160c4dc77d1e4d4d3ab3c5b0bd3ff1eb"
+    },
+    {
+      "asset": "03-portfolio-mix.png",
+      "sha256": "295eb690085461732561f3ea0b2ec0ee7db41e1e484a50af689885f135329172"
+    },
+    {
+      "asset": "04-action-plan.png",
+      "sha256": "686583296f0137f0d9d8713d4501fadf07c490e7be7d675fac28d689399794cd"
+    }
+  ],
+  "source_images_preserved_unchanged": true
+}

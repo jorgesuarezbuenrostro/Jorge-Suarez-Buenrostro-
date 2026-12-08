@@ -10,6 +10,32 @@ I work across business, analytics and technology teams, translating technical fi
 
 I hold a **Master of Data Analytics from the University of Niagara Falls, Canada, with Distinction (CGPA 3.90)**, combining my commercial experience with applied skills in Python, SQL, Power BI, predictive analytics and statistical modelling.
 
+## Professional case studies
+
+### [Aeroméxico: Price Elasticity & Revenue Risk](case-studies/aeromexico-price-elasticity/)
+
+How do prices, economic activity and capacity relate to airline demand and revenue assumptions?
+
+Original professional work using EViews, econometric demand modelling and elasticity interpretation to connect quantitative analysis with pricing, capacity and revenue-risk discussions.
+
+**EViews · Econometrics · Price elasticity · Demand analysis · Scenario planning**
+
+### [Aeroméxico: Ancillary Revenue Strategy & Growth](case-studies/aeromexico-ancillary-revenue/)
+
+How can product strategy, customer touchpoints and commercial effectiveness grow ancillary revenue?
+
+Convention material I developed covering portfolio segmentation, revenue mix, reported 2015 growth of **81% for products and 18% for fees**, and the historical action plan for further development.
+
+**Revenue strategy · Pricing · Product development · Channel strategy · Performance analysis**
+
+### [Escapadas.mx: Marketplace Growth & Monetization](case-studies/escapadas-marketplace-growth/)
+
+How can a travel marketplace build value for travelers and suppliers and develop multiple revenue streams?
+
+The stakeholder pitch and business plan I developed at G21, connecting the value proposition, acquisition, supplier engagement and monetization. Reported platform traction is distinguished from the historical **2024-2029 financial scenarios**.
+
+**Product growth · Marketplace strategy · Monetization · Business intelligence · Financial planning**
+
 ## Featured projects
 
 ### [Canadian Airline Demand Analytics](https://github.com/jorgesuarezbuenrostro/canadian-airline-demand-analytics)
