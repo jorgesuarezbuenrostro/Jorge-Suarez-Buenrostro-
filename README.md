@@ -1,7 +1,49 @@
-# Jorge-Suarez-Buenrostro-
-Professional Profile
+# Jorge Suárez
 
-## About me
-Im a great professionla Data Analysts & Scientist 
-### Im economist with 100 years of experience 
-Soy trader
+### Business & Data Analytics | Pricing & Revenue Optimization | Product Growth & Commercial Strategy
+
+**I use data to solve business problems and turn complex analysis into clear, practical decisions.**
+
+I’m an economist and analytics professional with experience across aviation, online travel and digital marketplaces. My work connects customer insights, market data and financial analysis with decisions about pricing, demand, conversion and growth.
+
+I work across business, analytics and technology teams, translating technical findings into recommendations that commercial teams, executives and external partners can understand and use.
+
+I hold a **Master of Data Analytics from the University of Niagara Falls, Canada, with Distinction (CGPA 3.90)**, combining my commercial experience with applied skills in Python, SQL, Power BI, predictive analytics and statistical modelling.
+
+## Featured projects
+
+### [Canadian Airline Demand Analytics](https://github.com/jorgesuarezbuenrostro/canadian-airline-demand-analytics)
+
+How do economic activity, pricing and seasonality relate to Canadian air travel, and what do those relationships imply for commercial decisions?
+
+This portfolio combines industry research, demand and price-elasticity modelling, time-series evaluation and Power BI scenarios. It connects model results with practical questions about pricing, capacity and revenue, including comparisons against a seasonal forecasting benchmark.
+
+**Python · OLS · ARIMA/SARIMAX · Power BI · Scenario analysis**
+
+### [Machine Learning Trading Decision System for SPY](https://github.com/jorgesuarezbuenrostro/Machine-Learning-Trading-Decision-System-for-SPY)
+
+Can market signals support decisions about when to hold SPY and when to reduce exposure?
+
+A team research capstone connecting market data, predictive models and investment decisions. My contributions include data collection, research strategy, performance interpretation and communication. The work emphasizes walk-forward validation, risk, uncertainty and the evidence required before deploying a model.
+
+**Python · Feature engineering · Machine learning · Model evaluation · Research communication**
+
+## Commercial experience behind the analysis
+
+- **G21 / Escapadas.mx:** Led the development and growth of a digital travel marketplace that reached **6M+ cumulative visitors and 7,000 tourism suppliers**. Connected product priorities, supplier onboarding, acquisition workflows and performance analytics, and commercialized five of six monetization models.
+- **Despegar:** Helped increase **package sales by 70% year over year** through cross-selling initiatives and **national B2C sales by 35%**, combining commercial strategy, pricing analysis and improvements to the customer purchase journey.
+- **Aeroméxico:** Developed pricing, demand forecasting and commercial initiatives, including leadership of an ancillary revenue portfolio reaching approximately **USD 140M annually**.
+
+## Tools and analytical focus
+
+| Area | Tools and methods |
+| --- | --- |
+| Data analysis and modelling | Python, SQL, statistical modelling, predictive analytics, machine learning |
+| Commercial analytics | Demand forecasting, price elasticity, pricing, revenue optimization, conversion analysis |
+| Business intelligence and measurement | Power BI, Google Analytics, Looker Studio, KPI dashboards, scenario analysis |
+
+## Connect
+
+Based in **Ontario, Canada**. Interested in opportunities where analytics informs commercial strategy, product growth and better business decisions.
+
+[LinkedIn](https://www.linkedin.com/in/jorgesuarez-data-analytics-scientist/) · [Explore my repositories](https://github.com/jorgesuarezbuenrostro?tab=repositories)
