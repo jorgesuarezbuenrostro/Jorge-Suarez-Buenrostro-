@@ -36,6 +36,14 @@ An individual, instructor-guided graduate project combining Hadoop MapReduce, Py
 
 **Python · PySpark · Hadoop MapReduce · Databricks · Market Basket Analysis**
 
+### [KJCorp: SQL Database Design & Business Analytics](https://github.com/jorgesuarezbuenrostro/KJCorp-SQL-Analytics)
+
+How can operational records support decisions about sales, customers, inventory and payments?
+
+A team course project covering a **10-table relational database**, data loading and SQL analysis with simulated business records. The portfolio includes the original presentation and queries, result tables and a documented review of customer identity, invoice totals and payment status.
+
+**MySQL · Relational modelling · Joins and aggregations · Business analytics · Data quality**
+
 ## Commercial experience behind the analysis
 
 - **G21 / Escapadas.mx:** Led the development and growth of a digital travel marketplace that reached **6M+ cumulative visitors and 7,000 tourism suppliers**. Connected product priorities, supplier onboarding, acquisition workflows and performance analytics, and commercialized five of six monetization models.
