@@ -40,6 +40,22 @@ The presentation's system-equation discussion reports an economic-activity elast
 
 It also describes a **negative, inelastic price relationship**. That gives commercial teams a way to discuss how a pricing change can affect demand and revenue, alongside competition, capacity and the conditions of each market.
 
+### Price elasticity in plain language
+
+Price elasticity describes how strongly demand responds to a fare change. We compare its **absolute value, |ε|, with 1**, since the usual price-demand relationship is negative.
+
+- **Inelastic demand: |ε| < 1.** Passenger volume responds less than proportionally to a fare change. When fares rise, the additional revenue per passenger outweighs the smaller loss of passenger volume, so revenue tends to increase. A fare reduction tends to reduce revenue.
+- **Elastic demand: |ε| > 1.** Passenger volume responds more than proportionally. A fare increase tends to reduce revenue; a fare reduction can attract enough additional passengers to increase it.
+- **Unit-elastic demand: |ε| = 1.** The price and volume effects balance at the margin.
+
+**Simple example:** 1,000 passengers paying 100 monetary units generate 100,000 in revenue. If the fare rises 10% to 110 and volume falls 3% to 970 passengers, revenue becomes **106,700: an increase of 6.7%**. These are illustrative numbers, not historical Aeroméxico results.
+
+These relationships apply locally, with other demand drivers held constant. The example uses **revenue = average fare × passengers**; the case's corresponding identity is **passenger revenue = yield × RPKs**.
+
+**Finding an optimal fare:** in the standard unconstrained model, an interior revenue maximum occurs at **unit elasticity, |ε| = 1**. Applying this requires understanding how elasticity changes across prices and considering capacity, customer segments and competition.
+
+Conceptual references: [OpenStax, Elasticity and Pricing](https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing) · [University of Nebraska–Lincoln, Elasticity of Demand](https://mathbooks.unl.edu/AppliedCalculus/sec-3-8-elasticity-of-demand.html).
+
 ![Historical EViews system-equation output and presentation interpretation](assets/03-model-output.jpg)
 
 The source contains both a yield coefficient and a structural-change term. The portfolio preserves that output and explains the direction and business meaning of the relationship; a definitive combined price elasticity would require the original workfile and variable construction.
