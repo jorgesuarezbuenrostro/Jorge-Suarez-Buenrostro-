@@ -28,6 +28,14 @@ A team research capstone connecting market data, predictive models and investmen
 
 **Python · Feature engineering · Machine learning · Model evaluation · Research communication**
 
+### [Retail Big Data Analytics & Market Basket Analysis](https://github.com/jorgesuarezbuenrostro/Retail-big-data-analytics)
+
+How can retail transaction data inform market priorities and cross-selling decisions?
+
+An individual, instructor-guided graduate project combining Hadoop MapReduce, PySpark and FP-Growth to analyze **541,909 invoice lines**. The portfolio includes a separate Databricks grocery-affinity exercise and connects support, confidence and lift with practical commercial interpretation.
+
+**Python · PySpark · Hadoop MapReduce · Databricks · Market Basket Analysis**
+
 ## Commercial experience behind the analysis
 
 - **G21 / Escapadas.mx:** Led the development and growth of a digital travel marketplace that reached **6M+ cumulative visitors and 7,000 tourism suppliers**. Connected product priorities, supplier onboarding, acquisition workflows and performance analytics, and commercialized five of six monetization models.
