@@ -1,8 +1,16 @@
 # Neural networks for health risk classification
 
-**How much does overall accuracy tell us about the mistakes a model makes?**
+**Who might a clinic miss when planning follow-up calls?**
 
-I tested four neural network architectures on a course dataset with four risk tiers. The selected model classified **206 of 300 test cases correctly (68.7%)**. It identified 85.9% of the lowest tier but just 40.5% of Tier 2, the moderate-to-high category.
+A *tier* is a health risk level. This course dataset uses **Tier 0** (lowest), **Tier 1** (low to moderate), **Tier 2** (moderate to high) and **Tier 3** (highest).
+
+Suppose a clinic wants to call everyone in Tiers 2 and 3. Using the model alone would **miss 24 of the 66 test cases** in those groups and include 16 from the lower tiers.
+
+The **84 records** the model labelled Tier 1 included **23 of the 24 missed cases**. A manager could use the average time per review to estimate how many staff hours it would take to check those records.
+
+## Model results
+
+I tested four neural network architectures. The selected model predicted the exact tier for **206 of 300 test cases (68.7%)**. It correctly identified 85.9% of Tier 0 cases but only 40.5% of Tier 2 cases.
 
 [Read the one-page brief](health-risk-brief.pdf) · [Explore the notebook](health_risk_tiers.ipynb) · [Review the Python code](reproduce.py)
 
