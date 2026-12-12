@@ -1,0 +1,12 @@
+# Private course inputs and local working files
+*.csv
+!results/validation.csv
+!results/test_confusion.csv
+*.xlsx
+*.parquet
+*.pkl
+*.joblib
+data/
+__pycache__/
+.ipynb_checkpoints/
+.venv/

@@ -54,6 +54,14 @@ A team research capstone connecting market data, predictive models and investmen
 
 **Python · Feature engineering · Machine learning · Model evaluation · Research communication**
 
+### [Neural Networks for Health Risk Classification](projects/health-risk-neural-networks/)
+
+How well does a neural network recognise less frequent categories when most examples fall into a single tier?
+
+I compared four architectures and tested early stopping on a 1,500-example course dataset. The selected network classified **206 of 300 test cases correctly (68.7%)**. A closer look at its errors showed that it assigned more Tier 2 cases to Tier 1 than it identified correctly.
+
+**Python · scikit-learn · Neural networks · Model selection · Error analysis**
+
 ### [Retail Big Data Analytics & Market Basket Analysis](https://github.com/jorgesuarezbuenrostro/Retail-big-data-analytics)
 
 How can retail transaction data inform market priorities and cross-selling decisions?
