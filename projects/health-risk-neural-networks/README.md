@@ -6,6 +6,10 @@ At a checkup, a nurse might take your blood pressure and ask how much you sleep.
 
 The course dataset has four levels, from **Tier 0** (lowest risk) through **Tier 1** (low to moderate) and **Tier 2** (moderate to high) to **Tier 3** (highest).
 
+> **Research question**
+>
+> How often does a neural network correctly identify each health risk level when more than half of the cases are in the lowest-risk group?
+
 Imagine a clinic plans to call people in Tiers 2 and 3. Two fictional patients illustrate how a single step between tiers could change what happens next.
 
 - **Maya could miss a call she needs.** Her record says Tier 2, but the model puts her in Tier 1. Her name stays off the list, so a health concern could go unnoticed for longer.
