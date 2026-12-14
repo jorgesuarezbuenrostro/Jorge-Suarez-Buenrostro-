@@ -78,6 +78,14 @@ A team course project covering a **10-table relational database**, data loading 
 
 **MySQL · Relational modelling · Joins and aggregations · Business analytics · Data quality**
 
+### [Toronto Traffic Collision Analytics](https://github.com/jorgesuarezbuenrostro/toronto-traffic-collision-analytics-tool)
+
+Where and when are collisions most often reported in Toronto, and how often do they involve pedestrians?
+
+Our four-person team built a Streamlit dashboard over two Scrum sprints using Taiga to manage the backlog. I cleaned location data and developed the pedestrian involvement analysis with automated tests. My fork also documents a [post-course correction to the severity calculation](https://github.com/jorgesuarezbuenrostro/toronto-traffic-collision-analytics-tool/blob/main/docs/README.md).
+
+**Agile · Scrum · Taiga · Python · pandas · Streamlit · pytest**
+
 ## Commercial experience behind the analysis
 
 - **G21 / Escapadas.mx:** Led the development and growth of a digital travel marketplace that reached **6M+ cumulative visitors and 7,000 tourism suppliers**. Connected product priorities, supplier onboarding, acquisition workflows and performance analytics, and commercialized five of six monetization models.
