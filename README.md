@@ -54,6 +54,14 @@ A team research capstone connecting market data, predictive models and investmen
 
 **Python · Feature engineering · Machine learning · Model evaluation · Research communication**
 
+### [Toronto Traffic Collision Analytics](https://github.com/jorgesuarezbuenrostro/toronto-traffic-collision-analytics-tool)
+
+Where and when are collisions most often reported in Toronto, and how often do they involve pedestrians?
+
+Our four-person team built a Streamlit dashboard over two sprints. I cleaned location data and developed the pedestrian involvement analysis with automated tests. My fork also documents a [post-course correction to the severity calculation](https://github.com/jorgesuarezbuenrostro/toronto-traffic-collision-analytics-tool/blob/main/docs/README.md).
+
+**Agile team project with Scrum, Taiga and Python** · pandas · Streamlit · pytest
+
 ### [Neural Networks for Health Risk Classification](projects/health-risk-neural-networks/)
 
 How well does a neural network recognise less frequent categories when most examples fall into a single tier?
@@ -77,14 +85,6 @@ How can operational records support decisions about sales, customers, inventory 
 A team course project covering a **10-table relational database**, data loading and SQL analysis with simulated business records. The portfolio includes the original presentation and queries, result tables and a documented review of customer identity, invoice totals and payment status.
 
 **MySQL · Relational modelling · Joins and aggregations · Business analytics · Data quality**
-
-### [Toronto Traffic Collision Analytics](https://github.com/jorgesuarezbuenrostro/toronto-traffic-collision-analytics-tool)
-
-Where and when are collisions most often reported in Toronto, and how often do they involve pedestrians?
-
-Our four-person team built a Streamlit dashboard over two Scrum sprints using Taiga to manage the backlog. I cleaned location data and developed the pedestrian involvement analysis with automated tests. My fork also documents a [post-course correction to the severity calculation](https://github.com/jorgesuarezbuenrostro/toronto-traffic-collision-analytics-tool/blob/main/docs/README.md).
-
-**Agile · Scrum · Taiga · Python · pandas · Streamlit · pytest**
 
 ## Commercial experience behind the analysis
 
